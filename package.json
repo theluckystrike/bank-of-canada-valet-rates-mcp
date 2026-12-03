@@ -1,0 +1,54 @@
+{
+  "name": "bank-of-canada-valet-rates-mcp",
+  "version": "1.0.0",
+  "description": "Live Bank of Canada Valet FX rates against CAD, benchmark bond yields, overnight policy interest rates, and economic time series over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/bank-of-canada-valet-rates-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/bank-of-canada-valet-rates-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/bank-of-canada-valet-rates-mcp/",
+  "bin": {
+    "bank-of-canada-valet-rates-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "bank-of-canada",
+    "valet-api",
+    "cad-fx",
+    "bond-yields",
+    "policy-rate",
+    "central-bank",
+    "cloudflare-workers"
+  ]
+}
